@@ -1,18 +1,5 @@
-# En3sis Tap
+# en3sis/tap
 
-## How do I install these formulae?
-
-`brew install en3sis/tap/<formula>`
-
-Or `brew tap en3sis/tap` and then `brew install <formula>`.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "en3sis/tap"
-brew "<formula>"
+```bash
+brew install --cask en3sis/tap/figxit
 ```
-
-## Documentation
-
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
